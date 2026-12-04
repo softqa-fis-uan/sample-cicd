@@ -10,7 +10,7 @@ plugins {
     checkstyle
     pmd
     jacoco
-    id("com.github.spotbugs") version "6.5.13"
+    id("com.github.spotbugs") version "6.5.15"
 }
 
 group = "com.example.greetings"
